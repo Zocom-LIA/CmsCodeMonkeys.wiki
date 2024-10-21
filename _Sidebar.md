@@ -1,1 +1,0 @@
-CodeMonkeys.CMS.Public.Tests
