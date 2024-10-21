@@ -1,1 +1,1 @@
-Tests
+CodeMonkeys.CMS.Public.Tests
