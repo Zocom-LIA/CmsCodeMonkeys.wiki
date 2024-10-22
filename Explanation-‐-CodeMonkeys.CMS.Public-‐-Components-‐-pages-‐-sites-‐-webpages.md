@@ -1,34 +1,23 @@
-This `@code` section is a part of a Blazor component that interacts with a collection of `WebPage` entities and provides parameters to pass site-related data.
+This `@code` section is part of a Blazor component used for managing content, likely in a content management system (CMS) context. Here's a breakdown:
 
 ### **Explanation**
 
 - **Parameters**: The component accepts two parameters:
-  1. `SiteId`: Represents the ID of the site the webpages belong to.
-  2. `Pages`: A collection of `WebPage` objects that belong to the site.
-
-- **Confirmation Dialog Properties**: The section also contains variables related to a confirmation dialog:
-  - `ConfirmationTitle`: The title displayed in the confirmation dialog.
-  - `ConfirmationButtonText`: The text of the confirmation button.
-  - `CancelButtonText`: The text of the cancel button in the confirmation dialog.
-  - `ConfirmationMessage`: The message shown in the body of the confirmation dialog.
+  1. `Contents`: A list of `Content` objects. These could represent text, images, or other media types within a webpage or CMS platform.
+  2. `AddOrUpdateContent`: A delegate (function) that allows adding or updating content. This function is expected to be provided by the parent component and will handle content-related operations asynchronously.
 
 ### **Code Structure**
 
 ```csharp
 @code {
     [Parameter]
-    public int SiteId { get; set; } // Site ID passed from the parent component
+    public List<Content> Contents { get; set; } // List of content items to display or manage
 
     [Parameter]
-    public IEnumerable<WebPage> Pages { get; set; } // List of webpages associated with the site
-
-    private string? ConfirmationTitle; // Title for the confirmation dialog
-    private string? ConfirmationButtonText; // Confirmation button text
-    private string? CancelButtonText; // Cancel button text
-    private string? ConfirmationMessage; // Message for the confirmation dialog
+    public Func<Task> AddOrUpdateContent { get; set; } // Asynchronous function to add or update content
 }
 ```
 
 ### **Usage Context**
-This section is most likely used in a component that manages webpages for a specific site. The confirmation dialog variables are used to display confirmation dialogs (e.g., for deleting or editing pages), while `SiteId` and `Pages` help identify which site and pages are being managed in the current context.
-
+- The `Contents` list likely holds the content items displayed or edited within the component.
+- The `AddOrUpdateContent` delegate provides the functionality to add or update content items, making it easy to interact with these items via the UI (e.g., adding new content or editing existing content in a modal or form).
