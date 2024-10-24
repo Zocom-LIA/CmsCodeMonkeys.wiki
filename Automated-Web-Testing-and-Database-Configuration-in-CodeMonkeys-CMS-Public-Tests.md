@@ -188,7 +188,3 @@ In this example:
 ### Conclusion:
 
 The **`PublicTestsBase`** class provides a powerful framework for running automated web and database tests in the **CodeMonkeys CMS Public** project. It allows dynamic browser testing using **Selenium WebDriver** and ensures a flexible testing environment with an in-memory database. The ability to dynamically allocate ports and find free emails also ensures smooth test execution across multiple runs.
-
----
-
-Let me know if you need additional details or sections!
