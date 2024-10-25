@@ -1,4 +1,5 @@
-# CodeMonkeys.CMS.Public: Your Blazor-Powered CMS Solution
+# CodeMonkeys.CMS.Public
+## Your Blazor-Powered CMS Solution
 
 Welcome to the CodeMonkeys CMS wiki, your central hub for all project-related documentation and reference materials. The CodeMonkeys CMS is a modular, scalable content management system designed to streamline web development with Blazor and .NET technologies. It features a variety of components and services aimed at offering flexibility and ease of use for developers building modern web applications.
 
