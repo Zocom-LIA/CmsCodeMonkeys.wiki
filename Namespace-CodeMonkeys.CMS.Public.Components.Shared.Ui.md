@@ -6,8 +6,8 @@ The CodeMonkeys.CMS.Public.Components.Shared.Ui namespace within the CodeMonkeys
 
 ## Key Components
 
-- ModalDialog [Link to ModalDialog wiki page]
-- ConfirmationDialog [Link to ConfirmationDialog wiki page]
+- [ModalDialog Component](Modal-Dialog-Component-in-Blazor-‐-CodeMonkeys.CMS.Public-‐-Shared-‐-ui)
+- [Confirmation Dialog](Confirmation-Dialog-Component-in-Blazor-‐-CodeMonkeys.CMS.Public-‐-Shared-‐-ui)
 
 ## Usage
 
