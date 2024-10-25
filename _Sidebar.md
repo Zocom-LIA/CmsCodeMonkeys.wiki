@@ -1,6 +1,6 @@
 ### References
 
-#### [CodeMonkeys.CMS.Public](wiki/)
+#### [CodeMonkeys.CMS.Public](home)
 
 - [Components](Namespace-CodeMonkeys.CMS.Public.Components)
 - [Components.Account](Namespace-CodeMonkeys.CMS.Public.Components.Account)
