@@ -146,7 +146,3 @@ public void RegisterTest()
 ### Conclusion:
 
 The **LoggedOutTests** class is crucial for ensuring that the **CodeMonkeys CMS** behaves as expected for users who are not logged in. It covers the entry page and user registration flow, providing valuable feedback about the system's reliability. By leveraging Selenium WebDriver, the class can simulate real-world user interactions, ensuring the site's usability and functionality for unauthenticated users.
-
---- 
-
-Feel free to expand on any section if needed or add more details!
