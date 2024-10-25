@@ -46,7 +46,7 @@ Shared utilities, constants, and helper methods used across the CMS.
 
   Contains configuration files for the application or database.
 
-- [CodeMonkeys.CMS.Public.Shared.DTOs](Namespace-CodeMonkeys.CMS.Public.Shared.DTOs)
+- CodeMonkeys.CMS.Public.Shared.DTOs
 
   Contains Data Transfer Objects used to transfer data between different parts of the application.
 
@@ -62,11 +62,11 @@ Shared utilities, constants, and helper methods used across the CMS.
 
   Contains custom extensions to existing classes or libraries for added functionality.
 
-- [CodeMonkeys.CMS.Public.Shared.Migrations](Namespace-CodeMonkeys.CMS.Public.Shared.Migrations)
+- CodeMonkeys.CMS.Public.Shared.Migrations
 
   Contains files for database migrations if the CMS uses a database for storage.
 
-- [CodeMonkeys.CMS.Public.Shared.Profiles](Namespace-CodeMonkeys.CMS.Public.Shared.Profiles)
+- CodeMonkeys.CMS.Public.Shared.Profiles
 
   Contains AutoMapper profiles for mapping data between different representations (e.g., DTOs to Entities).
 
