@@ -30,11 +30,14 @@ Contains Blazor pages that implement specific CMS functionalities, such as creat
 1. Import the Namespace: In your Blazor component, import the CodeMonkeys.CMS.Public.Components namespace using the @using directive.
    Reference Components: Use the component's tag to reference it in your Razor markup. For example, to use the Login component:
 2. Razor CSHTML
-blazor```
+
+```blazor
 <Login />
 ```
+
 3. Pass Parameters: If the component requires parameters, pass them using attributes within the tag. For example:
-blazor```
+
+```blazor
 <ModalDialog Title="Confirmation" Message="Are you sure you want to delete this item?" />
 ```
 
