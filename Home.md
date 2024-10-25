@@ -42,12 +42,38 @@ This is the primary namespace for the public-facing elements of the CMS. It incl
 
 Shared utilities, constants, and helper methods used across the CMS.
 
-- [CodeMonkeys.CMS.Public.Shared.Configuration](Namespace-CodeMonkeys.CMS.Public.Shared.Configuration): Contains configuration files for the application or database.
-- [CodeMonkeys.CMS.Public.Shared.DTOs](Namespace-CodeMonkeys.CMS.Public.Shared.DTOs): Contains Data Transfer Objects used to transfer data between different parts of the application.
-- [CodeMonkeys.CMS.Public.Shared.Data](Namespace-CodeMonkeys.CMS.Public.Shared.Data): Contains classes or methods for data access or manipulation.
-- [CodeMonkeys.CMS.Public.Shared.Entities](Namespace-CodeMonkeys.CMS.Public.Shared.Entities): Contains entity classes that represent data models (e.g., User, Site, Content).
-- [CodeMonkeys.CMS.Public.Shared.Extensions](Namespace-CodeMonkeys.CMS.Public.Shared.Extensions): Contains custom extensions to existing classes or libraries for added functionality.
-- [CodeMonkeys.CMS.Public.Shared.Migrations](Namespace-CodeMonkeys.CMS.Public.Shared.Migrations): Contains files for database migrations if the CMS uses a database for storage.
-- [CodeMonkeys.CMS.Public.Shared.Profiles](Namespace-CodeMonkeys.CMS.Public.Shared.Profiles): Contains AutoMapper profiles for mapping data between different representations (e.g., DTOs to Entities).
-- [CodeMonkeys.CMS.Public.Shared.Repository](Namespace-CodeMonkeys.CMS.Public.Shared.Repository): Contains classes responsible for interacting with the data source (e.g., database).
-- [CodeMonkeys.CMS.Public.Shared.Services](Namespace-CodeMonkeys.CMS.Public.Shared.Services): Contains services used throughout the CMS application (e.g., site service, content service).
+- [CodeMonkeys.CMS.Public.Shared.Configuration](Namespace-CodeMonkeys.CMS.Public.Shared.Configuration)
+
+  Contains configuration files for the application or database.
+
+- [CodeMonkeys.CMS.Public.Shared.DTOs](Namespace-CodeMonkeys.CMS.Public.Shared.DTOs)
+
+  Contains Data Transfer Objects used to transfer data between different parts of the application.
+
+- [CodeMonkeys.CMS.Public.Shared.Data](Namespace-CodeMonkeys.CMS.Public.Shared.Data)
+
+  Contains classes or methods for data access or manipulation.
+
+- [CodeMonkeys.CMS.Public.Shared.Entities](Namespace-CodeMonkeys.CMS.Public.Shared.Entities)
+
+  Contains entity classes that represent data models (e.g., User, Site, Content).
+
+- [CodeMonkeys.CMS.Public.Shared.Extensions](Namespace-CodeMonkeys.CMS.Public.Shared.Extensions)
+
+  Contains custom extensions to existing classes or libraries for added functionality.
+
+- [CodeMonkeys.CMS.Public.Shared.Migrations](Namespace-CodeMonkeys.CMS.Public.Shared.Migrations)
+
+  Contains files for database migrations if the CMS uses a database for storage.
+
+- [CodeMonkeys.CMS.Public.Shared.Profiles](Namespace-CodeMonkeys.CMS.Public.Shared.Profiles)
+
+  Contains AutoMapper profiles for mapping data between different representations (e.g., DTOs to Entities).
+
+- [CodeMonkeys.CMS.Public.Shared.Repository](Namespace-CodeMonkeys.CMS.Public.Shared.Repository)
+
+  Contains classes responsible for interacting with the data source (e.g., database).
+
+- [CodeMonkeys.CMS.Public.Shared.Services](Namespace-CodeMonkeys.CMS.Public.Shared.Services)
+
+  Contains services used throughout the CMS application (e.g., site service, content service).
