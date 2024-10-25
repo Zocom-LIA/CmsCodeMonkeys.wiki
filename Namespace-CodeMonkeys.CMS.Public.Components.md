@@ -1,2 +1,2 @@
-# Overview CodeMonkeys.CMS.Public
+# Namespace: CodeMonkeys.CMS.Public.Components
 
