@@ -29,7 +29,6 @@ This is the primary namespace for the public-facing elements of the CMS. It incl
   - [CodeMonkeys.CMS.Public.Components.Layout](Namespace-CodeMonkeys.CMS.Public.Components.Layout)
 
     Contains Blazor layout components responsible for the overall application layout, such as headers, navigation bars, and footers.
-Pages: This namespace likely contains Blazor pages specific to the CMS functionality (e.g., page for creating new sites, editing existing pages).
 
   - [CodeMonkeys.CMS.Public.Components.Pages](Namespace-CodeMonkeys.CMS.Public.Components.Pages)
 
