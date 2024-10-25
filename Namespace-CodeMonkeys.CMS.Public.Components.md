@@ -14,9 +14,9 @@ The CodeMonkeys.CMS.Public.Components namespace within the CodeMonkeys.CMS.Publi
 - [Layout Components](Namespace-CodeMonkeys.CMS.Public.Components.Layout):
   Defines the overall structure and layout of the CMS application, including headers, navigation menus, and footers.
 
-- Shared Components:
+- [Shared Components](Namespace-CodeMonkeys.CMS.Public.Components.Shared):
 Reusable components that are shared across different parts of the CMS, providing common UI elements or functionalities.
-- UI Components:
+- [Shared UI Components](Namespace-CodeMonkeys.CMS.Public.Components.Shared.Ui):
 Components that focus on user interface elements, including modal dialogs, confirmation popups, and other interactive elements.
 
 ## CMS-Specific Pages
