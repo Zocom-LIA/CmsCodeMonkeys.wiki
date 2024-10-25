@@ -55,8 +55,3 @@ The page displays the name of the site and allows the authenticated user to mana
 1. **Site Management**: If the `Site` is loaded, the page displays the title "Manage Menus for '[Site Name]'". If the site is `null`, the log will warn the user.
 2. **Menu Retrieval**: The menus for the specific site are fetched using the `MenuService`.
 3. **Error Handling**: If the site is not found, the logger will display a warning that the site for the user with the specific ID is not found.
-
-### **Enhancements**
-You can extend this page by adding:
-- A table or list to display menus.
-- Edit, delete, and add menu options for improved functionality.
