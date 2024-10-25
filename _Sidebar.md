@@ -1,3 +1,5 @@
+[Home](/)
+
 ### References
 
 #### [CodeMonkeys.CMS.Public](/)
@@ -7,7 +9,6 @@
 - [Components.Layout](Namespace-CodeMonkeys.CMS.Public.Components.Layout)
 - [Components.Pages](Namespace-CodeMonkeys.CMS.Public.Components.Pages)
 - [Components.Shared](Namespace-CodeMonkeys.CMS.Public.Components.Shared)
-
 
 #### [CodeMonkeys.CMS.Public.Components.Shared](Namespace-CodeMonkeys.CMS.Public.Shared)
 
