@@ -16,9 +16,9 @@ This wiki will guide you through the core namespaces and components of the CodeM
 
 ## Project Structure and Documentation Links
 
-- [Overview CodeMonkeys.CMS.Public](Overview-CodeMonkeys.CMS.Public)
+### CodeMonkeys.CMS.Public
 
-  This is the primary namespace for the public-facing elements of the CMS. It includes various components, services, and shared resources that form the foundation of the system.
+This is the primary namespace for the public-facing elements of the CMS. It includes various components, services, and shared resources that form the foundation of the system.
 
 - [CodeMonkeys.CMS.Public.Components](Namespace-CodeMonkeys.CMS.Public.Components)
 
