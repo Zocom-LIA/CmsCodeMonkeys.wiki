@@ -18,7 +18,7 @@ This wiki will guide you through the core namespaces and components of the CodeM
 
 - [Overview CodeMonkeys.CMS.Public](Overview-CodeMonkeys.CMS.Public)
 
-This is the primary namespace for the public-facing elements of the CMS. It includes various components, services, and shared resources that form the foundation of the system.
+  This is the primary namespace for the public-facing elements of the CMS. It includes various components, services, and shared resources that form the foundation of the system.
 
 - [CodeMonkeys.CMS.Public.Components](Namespace-CodeMonkeys.CMS.Public.Components)
 
@@ -40,7 +40,7 @@ This is the primary namespace for the public-facing elements of the CMS. It incl
 
 - [CodeMonkeys.CMS.Public.Shared](Namespace-CodeMonkeys.CMS.Public.Shared)
 
-Shared utilities, constants, and helper methods used across the CMS.
+  Shared utilities, constants, and helper methods used across the CMS.
 
   - [CodeMonkeys.CMS.Public.Shared.Configuration](Namespace-CodeMonkeys.CMS.Public.Shared.Configuration): Contains configuration files for the application or database.
   - [CodeMonkeys.CMS.Public.Shared.DTOs](Namespace-CodeMonkeys.CMS.Public.Shared.DTOs): Contains Data Transfer Objects used to transfer data between different parts of the application.
