@@ -8,14 +8,13 @@ The CodeMonkeys.CMS.Public.Components.Pages namespace contains a collection of B
 
 - [Home Page](Blazor-Home-Page-‐-Role‐Based-Content-Display-‐-CodeMonkeys.CMS.Public-‐-Components-‐-pages)
 
-  Displays different content based on user authentication status.
-
+  - Displays different content based on user authentication status.
   - For unauthorized users: Shows a welcome message or promotional content.
   - For authorized users: Provides information about the platform, its features, and CMS systems.
 
 - [Create New Site Page](Blazor-Page-for-Creating-a-New-Site-‐-CodeMonkeys.CMS.Public-‐-Components-‐-pages-‐-sites)
 
-  Allows authorized users to create a new site.
+  - Allows authorized users to create a new site.
   - Includes validation and error handling.
   - Redirects the user to the site's management page upon successful creation.
 
